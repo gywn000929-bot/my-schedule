@@ -75,6 +75,8 @@
   .bgev{left:0!important;right:0!important;border:0;border-left:4px solid #e8c95a;border-radius:0;opacity:.45;z-index:1;box-shadow:none;font-size:11px;pointer-events:none}
   .bgev b{pointer-events:auto;display:inline-block!important;cursor:pointer}
   .ev b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ck{cursor:pointer;font-size:13px}.ev.done{opacity:.5}.ev.done b{text-decoration:line-through}
+  .tasks{list-style:none;margin:0 0 8px;padding:0;font-size:14px}.tasks li{display:flex;gap:6px;align-items:baseline;padding:3px 0;border-bottom:1px dashed #d9e6f2}.tasks .dl{font-family:'Jua';color:var(--blue);min-width:44px}.tasks li.done span.t{text-decoration:line-through;color:var(--sub)}.tasks input{width:18px;height:18px;accent-color:#3f8fd8}
   .ev small{color:#555;font-size:10.5px}
   .ev .rp{position:absolute;right:5px;top:3px;font-size:10px}
   .now{position:absolute;left:0;right:0;height:0;border-top:2px solid var(--pink);z-index:4;pointer-events:none}
@@ -204,7 +206,7 @@
       <div class="field"><label>반복</label>
         <select id="fRepeat"><option value="">반복 없음</option><option value="weekly">매주 같은 요일</option><option value="weekdays">평일(월~금)</option><option value="daily">매일</option></select>
       </div>
-      <div class="field"><label style="display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="fBg" style="width:auto"> 배경으로 깔기 (회사 시간처럼 다른 일정 뒤에 표시)</label></div>
+      <div class="field"><label style="display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="fTask" style="width:auto"> 할 일(체크박스)</label><label style="display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="fBg" style="width:auto"> 배경으로 깔기 (회사 시간처럼 다른 일정 뒤에 표시)</label></div>
       <div class="field"><label>메모 · 장소</label><textarea id="fMemo" rows="2"></textarea></div>
       <div class="err" id="fErr"></div>
       <div class="actions">
@@ -253,6 +255,7 @@
   function status(t){const el=document.getElementById('sync');if(el)el.textContent=t;}
   function typing(){const a=document.activeElement;return a&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT');}
   async function connect(){
+    for(let i=0;i<40&&!(window.claude&&claude.use);i++)await new Promise(r=>setTimeout(r,200));
     if(!window.claude||!claude.use){status('이 브라우저에 저장 중');return;}
     status('불러오는 중…');
     const t=setTimeout(()=>status('연결이 늦어요. 이 브라우저에 임시 저장 중'),10000);
@@ -287,6 +290,13 @@
   }
 
   // lay out overlapping events side by side
+  function isDone(e,key){return !!(e.doneOn&&e.doneOn[key]);}
+  function toggleDone(id,key){const e=db.events.find(x=>x.id===id);if(!e)return;e.doneOn=Object.assign({},e.doneOn||{});if(e.doneOn[key])delete e.doneOn[key];else e.doneOn[key]=true;putEvent(e);render();}
+  function taskList(days){
+    const rows=[];days.forEach(d=>{const key=ymd(d);eventsOn(d).filter(e=>e.task).forEach(e=>rows.push({d,key,e}));});
+    if(!rows.length)return '<p style="color:var(--sub);font-size:13px;margin:0 0 6px">이번 주 할 일이 없어요.</p>';
+    return '<ul class="tasks">'+rows.map(({d,key,e})=>`<li class="${isDone(e,key)?'done':''}"><input type="checkbox" data-tk="${e.id}" data-d="${key}" ${isDone(e,key)?'checked':''}><span class="dl">${d.getMonth()+1}/${d.getDate()} ${WD[d.getDay()]}</span><span class="t">${e.start} ${esc(e.title)}</span></li>`).join('')+'</ul>';
+  }
   function layout(list){
     const items=list.map(e=>({e,s:toMin(e.start),f:Math.max(toMin(e.end),toMin(e.start)+15)}));
     let groups=[],g=[],gEnd=-1;
@@ -317,7 +327,7 @@
     const wk='w-'+ymd(ws);
     $('view').innerHTML=timetable(days)+`
       <div class="boxes">
-        <div class="box blue"><h3>이번 주 할 일 · 메모</h3><textarea class="lined" data-note="${wk}-memo" placeholder="이번 주에 챙길 것들">${esc(db.notes[wk+'-memo']||'')}</textarea></div>
+        <div class="box blue"><h3>이번 주 할 일</h3>${taskList(days)}<textarea class="lined" data-note="${wk}-memo" placeholder="이번 주에 챙길 것들">${esc(db.notes[wk+'-memo']||'')}</textarea></div>
         <div class="box pink"><div class="paper"><h3>이번 주 칭찬</h3><textarea class="lined" data-note="${wk}" placeholder="이번 주 잘한 일을 적어 보세요">${esc(db.notes[wk]||'')}</textarea></div></div>
       </div>`;
     afterTimetable();
@@ -365,8 +375,8 @@
         if(f<=START_H*60||s>=END_H*60)return;
         const top=(s-START_H*60)/60*px, hgt=Math.max((f-s)/60*px-2,18);
         const w=100/it.n;
-        h+=`<div class="ev" data-id="${it.e.id}" style="top:${top}px;height:${hgt}px;background:${catColor(it.e.cat)};left:calc(${w*it.lane}% + 3px);right:auto;width:calc(${w}% - 6px)">
-          ${it.e.repeat?'<span class="rp" title="반복">↻</span>':''}<b>${esc(it.e.title)}</b><small>${it.e.start}–${it.e.end}</small>${it.e.memo&&hgt>50?`<small style="display:block">${esc(it.e.memo)}</small>`:''}</div>`;
+        h+=`<div class="ev ${it.e.task&&isDone(it.e,key)?'done':''}" data-id="${it.e.id}" style="top:${top}px;height:${hgt}px;background:${catColor(it.e.cat)};left:calc(${w*it.lane}% + 3px);right:auto;width:calc(${w}% - 6px)">
+          ${it.e.repeat?'<span class="rp" title="반복">↻</span>':''}<b>${it.e.task?`<span class="ck" data-ck="${it.e.id}" data-d="${key}">${isDone(it.e,key)?'☑':'☐'}</span> `:''}${esc(it.e.title)}</b><small>${it.e.start}–${it.e.end}</small>${it.e.memo&&hgt>50?`<small style="display:block">${esc(it.e.memo)}</small>`:''}</div>`;
       });
       if(key===today){const n=new Date(),m=n.getHours()*60+n.getMinutes();if(m>=START_H*60&&m<END_H*60)h+=`<div class="now" style="top:${(m-START_H*60)/60*px}px"></div>`;}
       h+=`</div>`;
@@ -376,7 +386,9 @@
 
   let scrolled=false;
   function afterTimetable(){
+    document.querySelectorAll('[data-tk]').forEach(c=>c.onchange=()=>toggleDone(c.dataset.tk,c.dataset.d));
     document.querySelectorAll('.dcol').forEach(col=>col.addEventListener('click',ev=>{
+      const ck=ev.target.closest('[data-ck]');if(ck){ev.stopPropagation();toggleDone(ck.dataset.ck,ck.dataset.d);return;}
       const evEl=ev.target.closest('.ev');
       if(evEl){openModal(db.events.find(e=>e.id===evEl.dataset.id),col.dataset.date);return;}
       const slot=ev.target.closest('.slot');
@@ -385,7 +397,7 @@
     document.querySelectorAll('[data-goday]').forEach(el=>el.onclick=()=>{cur=parse(el.dataset.goday);view='day';render();});
     document.querySelectorAll('textarea[data-note]').forEach(t=>t.addEventListener('input',()=>{const k=t.dataset.note;if(t.value.trim())db.notes[k]=t.value;else delete db.notes[k];putNote(k);}));
     const sc=$('ttScroll');
-    if(sc){const px=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hour'))||52;sc.scrollTop=Math.max(0,(new Date().getHours()-START_H-1.5))*px;}
+    if(sc){const px=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hour'))||52;const h=new Date().getHours();sc.scrollTop=(((h>=10&&h<18)?h-1.5:8.5)-START_H)*px;}
   }
 
   function renderMonth(){
@@ -442,7 +454,7 @@
     $('fStart').value=ev?ev.start:(start||'09:00');
     $('fEnd').value=ev?ev.end:(end||'10:00');
     $('fRepeat').value=ev?(ev.repeat||''):'';
-    $('fMemo').value=ev?(ev.memo||''):'';$('fBg').checked=!!(ev&&ev.bg);
+    $('fMemo').value=ev?(ev.memo||''):'';$('fBg').checked=!!(ev&&ev.bg);$('fTask').checked=!!(ev&&ev.task);
     pickedCat=ev?ev.cat:'blue';paintCats();
     $('fDel').style.display=ev?'':'none';$('fDel').dataset.sure='';$('fDel').textContent='삭제';
     $('fErr').textContent=ev&&ev.repeat?'반복 일정은 수정·삭제하면 모든 날짜에 적용돼요.':'';
@@ -459,7 +471,7 @@
     if(!title){$('fErr').textContent='제목을 적어 주세요.';return;}
     if(!date||!s||!f){$('fErr').textContent='날짜와 시간을 넣어 주세요.';return;}
     if(toMin(f)<=toMin(s)){$('fErr').textContent='끝나는 시간이 시작보다 늦어야 해요.';return;}
-    const data={title,date,start:s,end:f,cat:pickedCat,repeat:$('fRepeat').value,memo:$('fMemo').value.trim(),bg:$('fBg').checked};
+    const data={title,date,start:s,end:f,cat:pickedCat,repeat:$('fRepeat').value,memo:$('fMemo').value.trim(),bg:$('fBg').checked,task:$('fTask').checked};
     let ev=editing;
     if(ev)Object.assign(ev,data);
     else{ev=Object.assign({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6)},data);db.events.push(ev);}
