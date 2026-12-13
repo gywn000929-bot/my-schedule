@@ -254,13 +254,28 @@
   function putWeather(k){save();if(cloud){const v=db.weather[k];(v===undefined?cloud.doc('weather/'+k).delete():cloud.doc('weather/'+k).set({w:v})).catch(()=>{});}}
   function status(t){const el=document.getElementById('sync');if(el)el.textContent=t;}
   function typing(){const a=document.activeElement;return a&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT');}
+  // GitHub 공개 주소: 저장소의 schedule.json(매일 아침 자동 갱신)을 불러와 합침. 완료 체크·직접 넣은 일정은 이 브라우저에 저장.
+  async function loadPublic(){
+    status('이 브라우저에 저장 중');
+    try{
+      const res=await fetch('schedule.json?ts='+Date.now(),{cache:'no-store'});if(!res.ok)return;
+      const pub=await res.json();if(!Array.isArray(pub.events))return;
+      const ids=new Set(pub.events.map(e=>e.id));
+      db.events=db.events.filter(e=>!e.pub||ids.has(e.id));
+      pub.events.forEach(pe=>{const cur=db.events.find(e=>e.id===pe.id);
+        if(cur){const keep=cur.doneOn;Object.assign(cur,pe,{pub:true});if(keep)cur.doneOn=Object.assign({},pe.doneOn||{},keep);}
+        else db.events.push(Object.assign({},pe,{pub:true}));});
+      save();render();
+      status('자동 업데이트 '+(pub.updated||'')+' · 완료 체크는 이 기기에 저장');
+    }catch(e){}
+  }
   async function connect(){
-    for(let i=0;i<40&&!(window.claude&&claude.use);i++)await new Promise(r=>setTimeout(r,200));
-    if(!window.claude||!claude.use){status('이 브라우저에 저장 중');return;}
+    for(let i=0;i<40&&window.parent!==window&&!(window.claude&&claude.use);i++)await new Promise(r=>setTimeout(r,200));
+    if(!window.claude||!claude.use){loadPublic();return;}
     status('불러오는 중…');
     const t=setTimeout(()=>status('연결이 늦어요. 이 브라우저에 임시 저장 중'),10000);
     try{cloud=await claude.use('db');}catch(e){cloud=null;}
-    if(!cloud){clearTimeout(t);status('이 브라우저에 저장 중');return;}
+    if(!cloud){clearTimeout(t);loadPublic();return;}
     const sub=(name,apply)=>cloud.collection(name).onSnapshot(snap=>{clearTimeout(t);apply(snap.docs);status('자동 저장 · 모든 기기에서 같은 일정');if(!typing()&&!document.getElementById('dim').classList.contains('show'))render();},err=>{clearTimeout(t);status('불러오기 실패: '+err.message);});
     sub('events',docs=>{db.events=docs.map(d=>Object.assign({id:d.id},d.data()));});
     sub('notes',docs=>{db.notes={};docs.forEach(d=>{db.notes[d.id]=d.data().text;});});
