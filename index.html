@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HAPPY DAYS 스케줄</title>
+<meta name="claude:search" content="다이어리처럼 꾸민 개인 스케줄 관리 페이지. 일~토 주간 타임테이블 칸을 눌러 일정을 추가하고, 월간 달력과 하루 보기로 일정을 확인한다. 파스텔 하늘색 배경, 둥근 칸, 오른쪽 1~12월 탭이 있는 플래너, 시간표, 캘린더.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
@@ -170,6 +171,7 @@
       <div id="view"></div>
       <footer id="foot">HAPPY DAYS</footer>
       <div class="backup">
+        <span id="sync"></span><br>
         <button id="exportBtn">백업 저장</button> · <button id="importBtn">백업 불러오기</button>
         <input type="file" id="importFile" accept="application/json" hidden>
       </div>
@@ -229,7 +231,27 @@
     try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&Array.isArray(d.events))return Object.assign({notes:{},weather:{}},d);}catch(e){}
     return {events:[],notes:{},weather:{}};
   }
-  function save(){localStorage.setItem(KEY,JSON.stringify(db));}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(db));}catch(e){}}
+
+  // ---- cloud sync (Claude artifact db) : falls back to this browser's localStorage ----
+  let cloud=null; const timers={};
+  function putEvent(e){save();if(cloud){const {id,...rest}=e;cloud.doc('events/'+id).set(rest).catch(err=>status('저장 실패: '+err.message));}}
+  function dropEvent(id){save();if(cloud)cloud.doc('events/'+id).delete().catch(()=>{});}
+  function putNote(k){save();if(!cloud)return;clearTimeout(timers[k]);timers[k]=setTimeout(()=>{const v=db.notes[k];(v?cloud.doc('notes/'+k).set({text:v}):cloud.doc('notes/'+k).delete()).catch(()=>{});},600);}
+  function putWeather(k){save();if(cloud){const v=db.weather[k];(v===undefined?cloud.doc('weather/'+k).delete():cloud.doc('weather/'+k).set({w:v})).catch(()=>{});}}
+  function status(t){const el=document.getElementById('sync');if(el)el.textContent=t;}
+  function typing(){const a=document.activeElement;return a&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT');}
+  async function connect(){
+    if(!window.claude||!claude.use){status('이 브라우저에 저장 중');return;}
+    status('불러오는 중…');
+    const t=setTimeout(()=>status('연결이 늦어요. 이 브라우저에 임시 저장 중'),10000);
+    try{cloud=await claude.use('db');}catch(e){cloud=null;}
+    if(!cloud){clearTimeout(t);status('이 브라우저에 저장 중');return;}
+    const sub=(name,apply)=>cloud.collection(name).onSnapshot(snap=>{clearTimeout(t);apply(snap.docs);status('자동 저장 · 모든 기기에서 같은 일정');if(!typing()&&!document.getElementById('dim').classList.contains('show'))render();},err=>{clearTimeout(t);status('불러오기 실패: '+err.message);});
+    sub('events',docs=>{db.events=docs.map(d=>Object.assign({id:d.id},d.data()));});
+    sub('notes',docs=>{db.notes={};docs.forEach(d=>{db.notes[d.id]=d.data().text;});});
+    sub('weather',docs=>{db.weather={};docs.forEach(d=>{db.weather[d.id]=d.data().w;});});
+  }
 
   // ---- date helpers (local time) ----
   function startOfDay(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate());}
@@ -301,7 +323,7 @@
         <div class="box blue"><h3>오늘의 기록</h3><textarea class="lined" data-note="d-${key}" placeholder="오늘 있었던 일">${esc(db.notes['d-'+key]||'')}</textarea></div>
         <div class="box pink"><div class="paper"><h3>오늘 칭찬</h3><textarea class="lined" data-note="d-${key}-good" placeholder="오늘 잘한 일">${esc(db.notes['d-'+key+'-good']||'')}</textarea></div></div>
       </div>`;
-    document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const i=+b.dataset.w;if(db.weather[key]===i)delete db.weather[key];else db.weather[key]=i;save();renderDay();});
+    document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const i=+b.dataset.w;if(db.weather[key]===i)delete db.weather[key];else db.weather[key]=i;putWeather(key);renderDay();});
     afterTimetable();
   }
 
@@ -345,7 +367,7 @@
       if(slot){const m=+slot.dataset.min;openModal(null,col.dataset.date,fmt(m),fmt(Math.min(m+60,24*60-1)));}
     }));
     document.querySelectorAll('[data-goday]').forEach(el=>el.onclick=()=>{cur=parse(el.dataset.goday);view='day';render();});
-    document.querySelectorAll('textarea[data-note]').forEach(t=>t.addEventListener('input',()=>{const k=t.dataset.note;if(t.value.trim())db.notes[k]=t.value;else delete db.notes[k];save();}));
+    document.querySelectorAll('textarea[data-note]').forEach(t=>t.addEventListener('input',()=>{const k=t.dataset.note;if(t.value.trim())db.notes[k]=t.value;else delete db.notes[k];putNote(k);}));
     const sc=$('ttScroll');
     if(sc){const px=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hour'))||52;sc.scrollTop=Math.max(0,(new Date().getHours()-START_H-1.5))*px;}
   }
@@ -406,7 +428,7 @@
     $('fRepeat').value=ev?(ev.repeat||''):'';
     $('fMemo').value=ev?(ev.memo||''):'';
     pickedCat=ev?ev.cat:'blue';paintCats();
-    $('fDel').style.display=ev?'':'none';
+    $('fDel').style.display=ev?'':'none';$('fDel').dataset.sure='';$('fDel').textContent='삭제';
     $('fErr').textContent=ev&&ev.repeat?'반복 일정은 수정·삭제하면 모든 날짜에 적용돼요.':'';
     $('dim').classList.add('show');
     setTimeout(()=>$('fTitle').focus(),30);
@@ -422,14 +444,15 @@
     if(!date||!s||!f){$('fErr').textContent='날짜와 시간을 넣어 주세요.';return;}
     if(toMin(f)<=toMin(s)){$('fErr').textContent='끝나는 시간이 시작보다 늦어야 해요.';return;}
     const data={title,date,start:s,end:f,cat:pickedCat,repeat:$('fRepeat').value,memo:$('fMemo').value.trim()};
-    if(editing)Object.assign(editing,data);
-    else db.events.push(Object.assign({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6)},data));
-    save();close();render();
+    let ev=editing;
+    if(ev)Object.assign(ev,data);
+    else{ev=Object.assign({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6)},data);db.events.push(ev);}
+    putEvent(ev);close();render();
   };
   $('fDel').onclick=()=>{
     if(!editing)return;
-    if(!confirm(`'${editing.title}' 일정을 지울까요?`))return;
-    db.events=db.events.filter(e=>e!==editing);save();close();render();
+    if($('fDel').dataset.sure!=='1'){$('fDel').dataset.sure='1';$('fDel').textContent='정말 삭제';return;}
+    const id=editing.id;db.events=db.events.filter(e=>e!==editing);dropEvent(id);close();render();
   };
 
   // ---- backup ----
@@ -442,13 +465,17 @@
   $('importFile').onchange=async e=>{
     const file=e.target.files[0];if(!file)return;
     try{const d=JSON.parse(await file.text());if(!Array.isArray(d.events))throw 0;
-      if(!confirm('지금 저장된 일정을 백업 파일 내용으로 바꿀까요?'))return;
-      db=Object.assign({notes:{},weather:{}},d);save();render();}
-    catch(_){alert('백업 파일을 읽지 못했어요.');}
+      const have=new Set(db.events.map(x=>x.id));
+      d.events.forEach(x=>{if(!have.has(x.id)){db.events.push(x);putEvent(x);}});
+      Object.entries(d.notes||{}).forEach(([k,v])=>{if(!db.notes[k]){db.notes[k]=v;putNote(k);}});
+      Object.entries(d.weather||{}).forEach(([k,v])=>{if(db.weather[k]===undefined){db.weather[k]=v;putWeather(k);}});
+      render();status('백업에서 일정 '+d.events.length+'개를 합쳤어요');}
+    catch(_){status('백업 파일을 읽지 못했어요.');}
     e.target.value='';
   };
 
-  render();
+  render();connect();
+  if(window.claude)$('exportBtn').style.display='none';
   setInterval(()=>{if(view!=='month'&&!$('dim').classList.contains('show')){const n=document.querySelector('.now');if(n){const t=new Date(),m=t.getHours()*60+t.getMinutes();n.style.top=((m-START_H*60)/60*52)+'px';}}},60000);
 })();
 </script>
