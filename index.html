@@ -64,6 +64,8 @@
   .slot:hover{background:#f3f9ff}
   .dcol.todaycol{background:#fffdf3}
   .ev{position:absolute;left:3px;right:3px;border-radius:10px;border:1.8px solid var(--ink);padding:3px 6px;font-size:12px;line-height:1.25;overflow:hidden;cursor:pointer;z-index:2;box-shadow:0 2px 0 #00000014}
+  .bgev{left:0!important;right:0!important;border:0;border-left:4px solid #e8c95a;border-radius:0;opacity:.45;z-index:1;box-shadow:none;font-size:11px;pointer-events:none}
+  .bgev b{pointer-events:auto;display:inline-block!important;cursor:pointer}
   .ev b{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .ev small{color:#555;font-size:10.5px}
   .ev .rp{position:absolute;right:5px;top:3px;font-size:10px}
@@ -192,8 +194,9 @@
       </div>
       <div class="field"><label>색깔</label><div class="cats" id="fCats"></div></div>
       <div class="field"><label>반복</label>
-        <select id="fRepeat"><option value="">반복 없음</option><option value="weekly">매주 같은 요일</option><option value="daily">매일</option></select>
+        <select id="fRepeat"><option value="">반복 없음</option><option value="weekly">매주 같은 요일</option><option value="weekdays">평일(월~금)</option><option value="daily">매일</option></select>
       </div>
+      <div class="field"><label style="display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="fBg" style="width:auto"> 배경으로 깔기 (회사 시간처럼 다른 일정 뒤에 표시)</label></div>
       <div class="field"><label>메모 · 장소</label><textarea id="fMemo" rows="2"></textarea></div>
       <div class="err" id="fErr"></div>
       <div class="actions">
@@ -269,6 +272,7 @@
       if(e.date===key)return true;
       if(!e.repeat||key<e.date)return false;
       if(e.repeat==='daily')return true;
+      if(e.repeat==='weekdays')return date.getDay()>0&&date.getDay()<6;
       if(e.repeat==='weekly')return parse(e.date).getDay()===date.getDay();
       return false;
     }).sort((a,b)=>toMin(a.start)-toMin(b.start));
@@ -344,7 +348,11 @@
       const key=ymd(d);
       h+=`<div class="dcol ${key===today?'todaycol':''}" data-date="${key}">`;
       for(let s=START_H*2;s<END_H*2;s++)h+=`<div class="slot" data-min="${s*30}"></div>`;
-      layout(eventsOn(d)).forEach(it=>{
+      eventsOn(d).filter(e=>e.bg).forEach(e=>{
+        const s=Math.max(toMin(e.start),START_H*60), f=Math.min(toMin(e.end),END_H*60); if(f<=s)return;
+        h+=`<div class="ev bgev" data-id="${e.id}" style="top:${(s-START_H*60)/60*px}px;height:${(f-s)/60*px}px;background:${catColor(e.cat)}"><b>${esc(e.title)}</b></div>`;
+      });
+      layout(eventsOn(d).filter(e=>!e.bg)).forEach(it=>{
         const s=Math.max(it.s,START_H*60), f=Math.min(it.f,END_H*60);
         if(f<=START_H*60||s>=END_H*60)return;
         const top=(s-START_H*60)/60*px, hgt=Math.max((f-s)/60*px-2,18);
@@ -383,8 +391,8 @@
       const d=addDays(start,i), key=ymd(d), evs=eventsOn(d);
       const cls=['mcell',d.getMonth()!==m?'out':'',d.getDay()===0?'sun':'',d.getDay()===6?'sat':'',key===today?'today':''].join(' ');
       h+=`<div class="${cls}" data-goday="${key}"><span class="mnum">${d.getDate()}</span>`
-        +evs.slice(0,3).map(e=>`<span class="chip" style="background:${catColor(e.cat)}">${e.start} ${esc(e.title)}</span>`).join('')
-        +(evs.length>3?`<div class="more">+${evs.length-3}개 더</div>`:'')+`</div>`;
+        +evs.filter(e=>!e.bg).slice(0,3).filter(e=>!e.bg).map(e=>`<span class="chip" style="background:${catColor(e.cat)}">${e.start} ${esc(e.title)}</span>`).join('')
+        +(evs.filter(e=>!e.bg).length>3?`<div class="more">+${evs.filter(e=>!e.bg).length-3}개 더</div>`:'')+`</div>`;
     }
     $('view').innerHTML=h+`</div>`;
     document.querySelectorAll('[data-goday]').forEach(el=>el.onclick=()=>{cur=parse(el.dataset.goday);view='day';render();});
@@ -426,7 +434,7 @@
     $('fStart').value=ev?ev.start:(start||'09:00');
     $('fEnd').value=ev?ev.end:(end||'10:00');
     $('fRepeat').value=ev?(ev.repeat||''):'';
-    $('fMemo').value=ev?(ev.memo||''):'';
+    $('fMemo').value=ev?(ev.memo||''):'';$('fBg').checked=!!(ev&&ev.bg);
     pickedCat=ev?ev.cat:'blue';paintCats();
     $('fDel').style.display=ev?'':'none';$('fDel').dataset.sure='';$('fDel').textContent='삭제';
     $('fErr').textContent=ev&&ev.repeat?'반복 일정은 수정·삭제하면 모든 날짜에 적용돼요.':'';
@@ -443,7 +451,7 @@
     if(!title){$('fErr').textContent='제목을 적어 주세요.';return;}
     if(!date||!s||!f){$('fErr').textContent='날짜와 시간을 넣어 주세요.';return;}
     if(toMin(f)<=toMin(s)){$('fErr').textContent='끝나는 시간이 시작보다 늦어야 해요.';return;}
-    const data={title,date,start:s,end:f,cat:pickedCat,repeat:$('fRepeat').value,memo:$('fMemo').value.trim()};
+    const data={title,date,start:s,end:f,cat:pickedCat,repeat:$('fRepeat').value,memo:$('fMemo').value.trim(),bg:$('fBg').checked};
     let ev=editing;
     if(ev)Object.assign(ev,data);
     else{ev=Object.assign({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6)},data);db.events.push(ev);}
