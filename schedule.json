@@ -1,5 +1,5 @@
 {
- "updated": "12/13 23:27",
+ "updated": "12/13 23:33",
  "events": [
   {
    "id": "task-vessel-list",
@@ -45,6 +45,17 @@
    "task": true
   },
   {
+   "id": "mail-f5-cancel-20261214",
+   "title": "F5 PO Cancel 요청 검토·회신",
+   "date": "2026-12-14",
+   "start": "11:20",
+   "end": "12:00",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "lunch",
    "title": "점심",
    "date": "2026-12-14",
@@ -53,6 +64,17 @@
    "cat": "green",
    "repeat": "weekdays",
    "bg": false
+  },
+  {
+   "id": "mail-newpo-20261214",
+   "title": "신규 PO 수신 회신·업체 발주 (F1·F2·F5)",
+   "date": "2026-12-14",
+   "start": "13:20",
+   "end": "14:00",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "task-pallet",
@@ -66,12 +88,78 @@
    "task": true
   },
   {
+   "id": "mail-jig-sunjy-20261214",
+   "title": "선준이 F3 JIG 스페어파트 항공 발주",
+   "date": "2026-12-14",
+   "start": "14:40",
+   "end": "15:20",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-jig-hq-20261214",
+   "title": "HQ JIG PO 처리 (F2DTP261210-01Z·02Z)",
+   "date": "2026-12-14",
+   "start": "15:20",
+   "end": "16:00",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-cancel-uju-20261214",
+   "title": "우주 발주취소 1,600ea 반영 확인",
+   "date": "2026-12-14",
+   "start": "16:00",
+   "end": "16:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-ket634533-20261214",
+   "title": "KET MG634533 90K 입고 확인 → F1 안내",
+   "date": "2026-12-14",
+   "start": "16:40",
+   "end": "17:20",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-yeonho-air-20261215",
    "title": "연호 자재 항공 출고 (ETD 15-Dec)",
    "date": "2026-12-15",
    "start": "09:00",
    "end": "09:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-f5short-20261215",
+   "title": "F5 긴급 Short PWBP-03V-WGL1(JST) 잔량 확인·회신",
+   "date": "2026-12-15",
+   "start": "09:40",
+   "end": "10:20",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-sea-revise-20261215",
+   "title": "F1 해상 요청 수정본(#2)·F5 VSE 리스트 대조",
+   "date": "2026-12-15",
+   "start": "10:20",
+   "end": "11:00",
+   "cat": "blue",
    "repeat": "",
    "bg": false,
    "task": true
