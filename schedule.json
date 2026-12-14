@@ -1,5 +1,5 @@
 {
- "updated": "12/14 21:34",
+ "updated": "12/15 08:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -258,6 +258,17 @@
    "start": "16:00",
    "end": "16:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-hanshin-ncv-20261215",
+   "title": "한신 INVERTER 부품 NCV 출하(12/18 CKD 동봉) 자료 확인",
+   "date": "2026-12-15",
+   "start": "16:40",
+   "end": "17:20",
+   "cat": "purple",
    "repeat": "",
    "bg": false,
    "task": true
