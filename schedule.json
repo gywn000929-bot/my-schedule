@@ -1,5 +1,5 @@
 {
- "updated": "12/15 13:44",
+ "updated": "12/15 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -347,6 +347,17 @@
    "start": "10:10",
    "end": "10:50",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-ul3398-red-20261216",
+   "title": "UL3398 #16 RED 610M 미통관 건 회신 확인",
+   "date": "2026-12-16",
+   "start": "11:00",
+   "end": "11:20",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
