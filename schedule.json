@@ -1,5 +1,5 @@
 {
- "updated": "12/15 15:44",
+ "updated": "12/15 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -291,13 +291,27 @@
    "cat": "mint",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-15": true
+   }
   },
   {
    "id": "mail-hanshin-ncv-20261215",
    "title": "한신 INVERTER 부품 NCV 출하(12/18 CKD 동봉) 자료 확인",
    "date": "2026-12-15",
    "start": "16:40",
+   "end": "17:20",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-hansol-stmt-20261215",
+   "title": "MS2612006 한솔 거래명세서 작성",
+   "date": "2026-12-15",
+   "start": "17:00",
    "end": "17:20",
    "cat": "purple",
    "repeat": "",
@@ -317,7 +331,7 @@
   },
   {
    "id": "mail-ms2612006-customs-20261215",
-   "title": "MS2612006 수입신고서 확인 (방콕-부산 LCL)",
+   "title": "MS2612006 수입신고서·수입필증 확인",
    "date": "2026-12-15",
    "start": "17:40",
    "end": "18:00",
