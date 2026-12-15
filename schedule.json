@@ -1,5 +1,5 @@
 {
- "updated": "12/15 11:44",
+ "updated": "12/15 12:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -230,7 +230,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-15": true
+   }
   },
   {
    "id": "mail-wesung-fc-20261215",
