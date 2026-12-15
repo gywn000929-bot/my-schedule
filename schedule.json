@@ -1,5 +1,5 @@
 {
- "updated": "12/15 10:44",
+ "updated": "12/15 11:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -216,6 +216,20 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
+   "task": true,
+   "doneOn": {
+    "2026-12-15": true
+   }
+  },
+  {
+   "id": "mail-wesung-dec-20261215",
+   "title": "위성단자 12월 출하 여부 회신·월별 Forecast 발송",
+   "date": "2026-12-15",
+   "start": "13:20",
+   "end": "13:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
    "task": true
   },
   {
@@ -227,7 +241,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-15": true
+   }
   },
   {
    "id": "mail-bit-ul1015-20261215",
@@ -280,6 +297,17 @@
    "start": "16:40",
    "end": "17:20",
    "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-daeil-stmt-20261215",
+   "title": "대일CST 거래명세서(12/14·12/15) 확인",
+   "date": "2026-12-15",
+   "start": "17:20",
+   "end": "17:40",
+   "cat": "blue",
    "repeat": "",
    "bg": false,
    "task": true
