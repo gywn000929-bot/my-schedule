@@ -1,5 +1,5 @@
 {
- "updated": "12/15 17:44",
+ "updated": "12/16 09:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -359,7 +359,7 @@
   },
   {
    "id": "mail-sea-qty-20261216",
-   "title": "선박 입고수량 업체 회신 취합",
+   "title": "선박 입고수량 업체 회신 취합 + BIT 재고·미납 회신",
    "date": "2026-12-16",
    "start": "10:10",
    "end": "10:50",
@@ -421,7 +421,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-16": true
+   }
   },
   {
    "id": "task-invoice",
