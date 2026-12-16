@@ -1,5 +1,5 @@
 {
- "updated": "12/16 10:44",
+ "updated": "12/16 11:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -427,6 +427,17 @@
    }
   },
   {
+   "id": "mail-km32-hold-20261216",
+   "title": "F5 KM32-22SCF(L) NG 595K 대체건 Koy에 대기 안내 회신",
+   "date": "2026-12-16",
+   "start": "13:40",
+   "end": "14:00",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-bando-fc-20261216",
    "title": "반도기전 업데이트 포캐스트 송부 (11월~3월, 1·2공장)",
    "date": "2026-12-16",
@@ -435,7 +446,10 @@
    "cat": "blue",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-16": true
+   }
   },
   {
    "id": "mail-runner-tb-20261217",
@@ -444,6 +458,17 @@
    "start": "09:00",
    "end": "09:20",
    "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-km32-decide-20261217",
+   "title": "KM32-22SCF(L) 052 사용 가능 여부 확인 → 에어 여부 Koy 답변",
+   "date": "2026-12-17",
+   "start": "09:20",
+   "end": "09:40",
+   "cat": "mint",
    "repeat": "",
    "bg": false,
    "task": true
