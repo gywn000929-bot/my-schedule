@@ -1,5 +1,5 @@
 {
- "updated": "12/16 17:44",
+ "updated": "12/16 18:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -447,6 +447,17 @@
    "start": "15:00",
    "end": "15:20",
    "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-air19-add-20261217",
+   "title": "에어 ETD 12/19 추가건 확인·컨펌 → Ning (F2 35747-0210)",
+   "date": "2026-12-17",
+   "start": "09:00",
+   "end": "09:20",
+   "cat": "mint",
    "repeat": "",
    "bg": false,
    "task": true
