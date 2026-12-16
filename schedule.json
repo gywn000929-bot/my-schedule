@@ -1,5 +1,5 @@
 {
- "updated": "12/16 18:44",
+ "updated": "12/16 19:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -545,6 +545,17 @@
    "date": "2026-12-17",
    "start": "11:40",
    "end": "12:00",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-feelux-mill-20261217",
+   "title": "필룩스에 F/CORE TR25*15*12 밀시트 요청 → 태국 전달",
+   "date": "2026-12-17",
+   "start": "13:20",
+   "end": "14:00",
    "cat": "blue",
    "repeat": "",
    "bg": false,
