@@ -1,5 +1,5 @@
 {
- "updated": "12/16 16:44",
+ "updated": "12/16 17:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -391,17 +391,6 @@
    "task": true
   },
   {
-   "id": "mail-yeonho-f2air-20261216",
-   "title": "연호 F2 에어 증량분 발주 진행",
-   "date": "2026-12-16",
-   "start": "11:20",
-   "end": "11:40",
-   "cat": "yellow",
-   "repeat": "",
-   "bg": false,
-   "task": true
-  },
-  {
    "id": "mail-ket-ship-20261216",
    "title": "KET 12/15 출하내역·직출하 거래명세표 확인",
    "date": "2026-12-16",
@@ -485,12 +474,34 @@
    "task": true
   },
   {
+   "id": "mail-yeonho-f2air-20261216",
+   "title": "[긴급] 연호 F2 에어 증량분 컨펌 → Ying 회신",
+   "date": "2026-12-17",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-yeonho-label-20261217",
    "title": "연호 포장 라벨 방향 개선 회신 확인",
    "date": "2026-12-17",
    "start": "10:00",
    "end": "10:40",
    "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-stmt-req-20261217",
+   "title": "거래명세서 오전 수신 확인 (목 선박 컨테이너 서류 마감)",
+   "date": "2026-12-17",
+   "start": "10:20",
+   "end": "10:40",
+   "cat": "blue",
    "repeat": "",
    "bg": false,
    "task": true
