@@ -1,5 +1,5 @@
 {
- "updated": "12/16 13:43",
+ "updated": "12/16 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -480,6 +480,17 @@
    "start": "09:20",
    "end": "09:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-label-20261217",
+   "title": "연호 포장 라벨 방향 개선 회신 확인",
+   "date": "2026-12-17",
+   "start": "10:00",
+   "end": "10:40",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
