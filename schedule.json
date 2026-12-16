@@ -1,5 +1,5 @@
 {
- "updated": "12/16 11:44",
+ "updated": "12/16 13:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -450,6 +450,17 @@
    "doneOn": {
     "2026-12-16": true
    }
+  },
+  {
+   "id": "mail-export-cert-20261216",
+   "title": "HSGCA2612004 수출필증 확인·보관 (인천-방콕 에어)",
+   "date": "2026-12-16",
+   "start": "15:00",
+   "end": "15:20",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "mail-runner-tb-20261217",
