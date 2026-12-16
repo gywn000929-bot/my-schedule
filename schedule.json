@@ -1,5 +1,5 @@
 {
- "updated": "12/16 09:43",
+ "updated": "12/16 10:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -403,7 +403,7 @@
   },
   {
    "id": "mail-ket-ship-20261216",
-   "title": "KET 12/15 출하내역 확인 (610222T-2 등)",
+   "title": "KET 12/15 출하내역·직출하 거래명세표 확인",
    "date": "2026-12-16",
    "start": "11:40",
    "end": "12:00",
@@ -425,6 +425,28 @@
    "doneOn": {
     "2026-12-16": true
    }
+  },
+  {
+   "id": "mail-bando-fc-20261216",
+   "title": "반도기전 업데이트 포캐스트 송부 (11월~3월, 1·2공장)",
+   "date": "2026-12-16",
+   "start": "14:00",
+   "end": "14:40",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-runner-tb-20261217",
+   "title": "런너테크 터미널블럭 행성 도착시간 확인",
+   "date": "2026-12-17",
+   "start": "09:00",
+   "end": "09:20",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "task-invoice",
