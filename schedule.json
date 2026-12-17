@@ -1,5 +1,5 @@
 {
- "updated": "12/17 15:45",
+ "updated": "12/17 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -543,7 +543,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-bando-stmt-20261217",
@@ -593,7 +596,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "task-invoice",
@@ -607,6 +613,17 @@
    "task": true
   },
   {
+   "id": "mail-hirose-air-20261217",
+   "title": "히로세 KM32 차주 에어/선박 분할 출하 대응 (결품 12/24)",
+   "date": "2026-12-17",
+   "start": "17:00",
+   "end": "17:40",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-etd-20261218",
    "title": "출고 ETD: F1·F2 항공+해상, F5",
    "date": "2026-12-18",
@@ -615,6 +632,17 @@
    "cat": "mint",
    "repeat": "",
    "bg": false
+  },
+  {
+   "id": "mail-smh200-ship-20261218",
+   "title": "[초긴급] SMH200-H06PR RED 12,000EA 우리카고 택배 출하 확인 → Ying 공유",
+   "date": "2026-12-18",
+   "start": "09:00",
+   "end": "09:20",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "mail-yeonho-carry-20261218",
