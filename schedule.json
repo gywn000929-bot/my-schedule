@@ -1,5 +1,5 @@
 {
- "updated": "12/17 14:44",
+ "updated": "12/17 15:45",
  "events": [
   {
    "id": "task-vessel-list",
@@ -579,7 +579,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-smh200-urgent-20261217",
@@ -614,12 +617,56 @@
    "bg": false
   },
   {
+   "id": "mail-yeonho-carry-20261218",
+   "title": "연호 12/24 선입고분 1월 마감 이월 가능 회신 확인",
+   "date": "2026-12-18",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-smh200-addpo-20261218",
+   "title": "SMH200-H06PR RED 추가 P/O 16,000PCS 수신 확인 (Ying)",
+   "date": "2026-12-18",
+   "start": "10:00",
+   "end": "10:20",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-jan1w-preship-20261221",
+   "title": "1월 1주차 물량 함께 출하 요청 (태양단자·반도기전, 계산서 1월)",
+   "date": "2026-12-21",
+   "start": "10:20",
+   "end": "10:40",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-bizplan-20261222",
    "title": "2027 사업계획서 자료 정리",
    "date": "2026-12-22",
    "start": "15:00",
    "end": "17:00",
    "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-preship-20261224",
+   "title": "연호 12/28 출고분 선입고 확인",
+   "date": "2026-12-24",
+   "start": "09:20",
+   "end": "09:40",
+   "cat": "mint",
    "repeat": "",
    "bg": false,
    "task": true
