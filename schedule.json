@@ -1,5 +1,5 @@
 {
- "updated": "12/17 11:43",
+ "updated": "12/17 12:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -563,6 +563,17 @@
    "start": "13:20",
    "end": "14:00",
    "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-holiday-20261217",
+   "title": "연호 연말 휴무 대비 발주·출고 일정 정리 (12/28~31 출고 불가)",
+   "date": "2026-12-17",
+   "start": "14:00",
+   "end": "14:40",
+   "cat": "yellow",
    "repeat": "",
    "bg": false,
    "task": true
