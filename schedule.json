@@ -1,5 +1,5 @@
 {
- "updated": "12/16 19:44",
+ "updated": "12/17 10:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -460,7 +460,10 @@
    "cat": "mint",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-runner-tb-20261217",
