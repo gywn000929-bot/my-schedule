@@ -1,5 +1,5 @@
 {
- "updated": "12/17 12:44",
+ "updated": "12/17 14:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -525,7 +525,7 @@
   },
   {
    "id": "mail-ket-cancel-20261217",
-   "title": "KET ST730220-5 PO 취소 가능 여부 검토·회신 (6,000×2)",
+   "title": "[재요청] KET ST730220-5 PO 취소 가능 여부 검토·회신 (6,000×2)",
    "date": "2026-12-17",
    "start": "10:40",
    "end": "11:20",
@@ -565,7 +565,10 @@
    "cat": "blue",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-yeonho-holiday-20261217",
@@ -574,6 +577,17 @@
    "start": "14:00",
    "end": "14:40",
    "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-smh200-urgent-20261217",
+   "title": "[초긴급] SMH200-H06PR RED 12K 생산·재고 회신 확인 (LG 적용)",
+   "date": "2026-12-17",
+   "start": "14:40",
+   "end": "15:00",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
