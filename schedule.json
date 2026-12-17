@@ -1,5 +1,5 @@
 {
- "updated": "12/17 10:44",
+ "updated": "12/17 11:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -496,7 +496,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-yeonho-label-20261217",
