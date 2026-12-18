@@ -1,5 +1,5 @@
 {
- "updated": "12/18 14:44",
+ "updated": "12/18 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -742,6 +742,16 @@
    "cat": "mint",
    "repeat": "",
    "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-feelux-fcst-20261221",
+   "title": "F5 FEELUX 포캐스트 회신 확인 (Koy)",
+   "date": "2026-12-21",
+   "start": "11:20",
+   "end": "11:40",
+   "cat": "pink",
+   "repeat": "none",
    "task": true
   },
   {
