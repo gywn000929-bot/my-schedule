@@ -1,5 +1,5 @@
 {
- "updated": "12/18 16:44",
+ "updated": "12/18 17:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -743,6 +743,20 @@
    "start": "16:40",
    "end": "17:00",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true,
+   "doneOn": {
+    "2026-12-18": true
+   }
+  },
+  {
+   "id": "mail-export-cert-20261218",
+   "title": "12-18 수출필증 확인·보관 (19-Dec 에어 KE651)",
+   "date": "2026-12-18",
+   "start": "17:20",
+   "end": "17:40",
+   "cat": "blue",
    "repeat": "",
    "bg": false,
    "task": true
