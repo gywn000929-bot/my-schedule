@@ -1,5 +1,5 @@
 {
- "updated": "12/18 11:44",
+ "updated": "12/18 12:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -156,17 +156,6 @@
    "start": "09:00",
    "end": "09:40",
    "cat": "mint",
-   "repeat": "",
-   "bg": false,
-   "task": true
-  },
-  {
-   "id": "mail-f5short-20261215",
-   "title": "F5 긴급 Short PWBP-03V-WGL1(JST) 잔량 확인·회신",
-   "date": "2026-12-15",
-   "start": "09:40",
-   "end": "10:20",
-   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
@@ -653,7 +642,10 @@
    "cat": "mint",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-18": true
+   }
   },
   {
    "id": "mail-newpo-ack-20261218",
@@ -715,6 +707,17 @@
    "doneOn": {
     "2026-12-18": true
    }
+  },
+  {
+   "id": "mail-f5short-20261215",
+   "title": "F5 PWBP-03V-WGL1(JST) 39,000 에어 출하 가능 여부 확인·회신 (Num)",
+   "date": "2026-12-18",
+   "start": "13:20",
+   "end": "13:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "mail-jan1w-preship-20261221",
