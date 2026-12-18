@@ -1,5 +1,5 @@
 {
- "updated": "12/18 12:44",
+ "updated": "12/18 13:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -715,6 +715,17 @@
    "start": "13:20",
    "end": "13:40",
    "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-daeil-sdffn-20261218",
+   "title": "대일CST SDFFN-25-4.0(N) 30,000 우리카고 택배 출하 확인 (에어 ETD 19-Dec)",
+   "date": "2026-12-18",
+   "start": "14:00",
+   "end": "14:20",
+   "cat": "mint",
    "repeat": "",
    "bg": false,
    "task": true
