@@ -1,5 +1,5 @@
 {
- "updated": "12/18 07:44",
+ "updated": "12/18 09:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -664,7 +664,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-18": true
+   }
   },
   {
    "id": "mail-yeonho-carry-20261218",
