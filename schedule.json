@@ -1,5 +1,5 @@
 {
- "updated": "12/18 15:44",
+ "updated": "12/18 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -599,7 +599,10 @@
    "cat": "yellow",
    "repeat": "weekly",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-hirose-air-20261217",
@@ -734,6 +737,17 @@
    }
   },
   {
+   "id": "mail-air-inv-19dec-20261218",
+   "title": "19-Dec 에어 인보이스 진행 (계장님 승인)",
+   "date": "2026-12-18",
+   "start": "16:40",
+   "end": "17:00",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-jan1w-preship-20261221",
    "title": "1월 1주차 물량 함께 출하 요청 (태양단자·반도기전, 계산서 1월)",
    "date": "2026-12-21",
@@ -760,6 +774,17 @@
    "date": "2026-12-21",
    "start": "15:00",
    "end": "15:40",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-ket-backdata-20261221",
+   "title": "KET 발주 백데이터 회신 확인 (김민지 계장님)",
+   "date": "2026-12-21",
+   "start": "15:40",
+   "end": "16:00",
    "cat": "purple",
    "repeat": "",
    "bg": false,
