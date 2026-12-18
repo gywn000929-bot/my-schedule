@@ -1,5 +1,5 @@
 {
- "updated": "12/18 09:44",
+ "updated": "12/18 10:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -720,6 +720,17 @@
    "start": "10:20",
    "end": "10:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-smt-return-20261221",
+   "title": "SMT 설비 재수입 검토 보고 (관세사 요율·물류 CIF 견적) 16시 마감",
+   "date": "2026-12-21",
+   "start": "15:00",
+   "end": "15:40",
+   "cat": "purple",
    "repeat": "",
    "bg": false,
    "task": true
