@@ -1,5 +1,5 @@
 {
- "updated": "12/18 18:44",
+ "updated": "12/21 07:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -762,8 +762,19 @@
    "task": true
   },
   {
+   "id": "mail-f5short-air-20261221",
+   "title": "F5 Short 에어 요청 확인·회신 (Num)",
+   "date": "2026-12-21",
+   "start": "09:20",
+   "end": "09:40",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-f1po-ack-20261221",
-   "title": "F1DTP261218-001 신규 PO 수신 확인 회신 (Ying)",
+   "title": "신규 PO 3건 수신 확인 회신 (F1DTP261218-001 Ying, F1DTP261219-001·F2DTP261219-002 Ning)",
    "date": "2026-12-21",
    "start": "09:40",
    "end": "10:00",
@@ -795,7 +806,7 @@
   },
   {
    "id": "mail-f1po-order-20261221",
-   "title": "F1DTP261218-001 업체 발주 넣기",
+   "title": "신규 PO 3건 업체 발주 넣기 (F1DTP261218-001, F1DTP261219-001, F2DTP261219-002)",
    "date": "2026-12-21",
    "start": "11:40",
    "end": "12:20",
@@ -811,6 +822,17 @@
    "start": "13:20",
    "end": "13:40",
    "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-f5inv-report-20261221",
+   "title": "F5DAE261204DT-EX(D) 입고 수량 차이 확인·회신 (Kik)",
+   "date": "2026-12-21",
+   "start": "13:40",
+   "end": "14:00",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
