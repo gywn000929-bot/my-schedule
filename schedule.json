@@ -1,5 +1,5 @@
 {
- "updated": "12/21 16:44",
+ "updated": "12/21 17:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -899,7 +899,7 @@
   },
   {
    "id": "mail-feelux-fcst-20261221",
-   "title": "Koy FEELUX 1~3월 forecast 받아 FEELUX에 전달",
+   "title": "FEELUX forecast(F1·F2·F5) 취합해 FEELUX에 회신",
    "date": "2026-12-22",
    "start": "09:20",
    "end": "10:00",
@@ -920,11 +920,11 @@
   },
   {
    "id": "mail-po-shortage-20261222",
-   "title": "F2(Nit)·F5(Koy) P/O 부족분 PO 수신 확인",
+   "title": "F2·F5 P/O 부족분 확인 + Ning 문의 회신",
    "date": "2026-12-22",
    "start": "10:40",
    "end": "11:20",
-   "cat": "yellow",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
@@ -982,6 +982,17 @@
    "cat": "mint",
    "repeat": "",
    "bg": false
+  },
+  {
+   "id": "mail-holiday-notice-20261228",
+   "title": "자재 창고에 휴무 안내문 부착 (1/1~1/3)",
+   "date": "2026-12-28",
+   "start": "09:00",
+   "end": "09:20",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "mail-etd-20270101",
