@@ -1,5 +1,5 @@
 {
- "updated": "12/21 17:44",
+ "updated": "12/21 18:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -815,7 +815,10 @@
    "cat": "mint",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-21": true
+   }
   },
   {
    "id": "mail-f1po-order-20261221",
