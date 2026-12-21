@@ -1,5 +1,5 @@
 {
- "updated": "12/21 11:44",
+ "updated": "12/21 12:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -869,6 +869,17 @@
    "start": "14:20",
    "end": "14:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-basis-20261221",
+   "title": "부장님 검토 회신 확인 → 연호 발주(1/1분 포함 여부) 진행",
+   "date": "2026-12-21",
+   "start": "14:40",
+   "end": "15:00",
+   "cat": "purple",
    "repeat": "",
    "bg": false,
    "task": true
