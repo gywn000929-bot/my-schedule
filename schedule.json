@@ -1,5 +1,5 @@
 {
- "updated": "12/21 07:44",
+ "updated": "12/21 09:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -12,7 +12,8 @@
    "bg": false,
    "task": true,
    "doneOn": {
-    "2026-12-14": true
+    "2026-12-14": true,
+    "2026-12-21": true
    }
   },
   {
@@ -781,7 +782,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-21": true
+   }
   },
   {
    "id": "mail-jan1w-preship-20261221",
@@ -789,6 +793,17 @@
    "date": "2026-12-21",
    "start": "10:20",
    "end": "10:40",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-urgent-air-20261221",
+   "title": "긴급 에어 자재 입고·인천 출하 확인 (위성 DR600-4S 18K, 대일 SDTCN-5.5 40K, 연호 SMH200)",
+   "date": "2026-12-21",
+   "start": "11:00",
+   "end": "11:20",
    "cat": "mint",
    "repeat": "",
    "bg": false,
@@ -813,7 +828,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-21": true
+   }
   },
   {
    "id": "mail-daeil-stmt-20261221",
