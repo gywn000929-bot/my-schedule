@@ -1,5 +1,5 @@
 {
- "updated": "12/21 13:44",
+ "updated": "12/21 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -818,16 +818,6 @@
    "task": true
   },
   {
-   "id": "mail-feelux-fcst-20261221",
-   "title": "F5 FEELUX 포캐스트 회신 확인 (Koy)",
-   "date": "2026-12-21",
-   "start": "11:20",
-   "end": "11:40",
-   "cat": "pink",
-   "repeat": "none",
-   "task": true
-  },
-  {
    "id": "mail-f1po-order-20261221",
    "title": "신규 PO 3건 업체 발주 넣기 (F1DTP261218-001, F1DTP261219-001, F2DTP261219-002)",
    "date": "2026-12-21",
@@ -908,12 +898,33 @@
    "task": true
   },
   {
+   "id": "mail-feelux-fcst-20261221",
+   "title": "Koy FEELUX 1~3월 forecast 받아 FEELUX에 전달",
+   "date": "2026-12-22",
+   "start": "09:20",
+   "end": "10:00",
+   "cat": "pink",
+   "repeat": "none",
+   "task": true
+  },
+  {
    "id": "mail-air-inbound-20261222",
    "title": "에어 자재 입고 확인 (12/22 입고분)",
    "date": "2026-12-22",
    "start": "10:00",
    "end": "10:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-po-shortage-20261222",
+   "title": "F2(Nit)·F5(Koy) P/O 부족분 PO 수신 확인",
+   "date": "2026-12-22",
+   "start": "10:40",
+   "end": "11:20",
+   "cat": "yellow",
    "repeat": "",
    "bg": false,
    "task": true
