@@ -1,5 +1,5 @@
 {
- "updated": "12/21 10:44",
+ "updated": "12/21 11:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -37,7 +37,8 @@
    "bg": false,
    "task": true,
    "doneOn": {
-    "2026-12-14": true
+    "2026-12-14": true,
+    "2026-12-21": true
    }
   },
   {
@@ -522,7 +523,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-17": true
+   }
   },
   {
    "id": "mail-po-ack-20261217",
@@ -892,6 +896,17 @@
    "task": true
   },
   {
+   "id": "mail-air-inbound-20261222",
+   "title": "에어 자재 입고 확인 (12/22 입고분)",
+   "date": "2026-12-22",
+   "start": "10:00",
+   "end": "10:40",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-air-inv-22dec-20261222",
    "title": "22-Dec 에어 인보이스 발송",
    "date": "2026-12-22",
@@ -909,6 +924,17 @@
    "start": "15:00",
    "end": "17:00",
    "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-vessel-inbound-20261223",
+   "title": "선박 자재 12/23 입고·입고수량 회신 확인",
+   "date": "2026-12-23",
+   "start": "10:00",
+   "end": "10:40",
+   "cat": "blue",
    "repeat": "",
    "bg": false,
    "task": true
