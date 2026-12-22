@@ -1,5 +1,5 @@
 {
- "updated": "12/22 15:44",
+ "updated": "12/22 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -346,7 +346,8 @@
    "bg": false,
    "task": true,
    "doneOn": {
-    "2026-12-16": true
+    "2026-12-16": true,
+    "2026-12-23": true
    }
   },
   {
@@ -986,6 +987,17 @@
    "task": true
   },
   {
+   "id": "mail-f2dtp-newitem-20261222",
+   "title": "F2DTP261219-002 신규 품번(태양 H/TUBE) 시스템 등록",
+   "date": "2026-12-22",
+   "start": "16:40",
+   "end": "17:00",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-swcfuse-10k-20261223",
    "title": "성우 SW-102T 1만개 추가 출하(12/24) 회신 확인",
    "date": "2026-12-23",
@@ -1014,6 +1026,17 @@
    "start": "10:20",
    "end": "10:40",
    "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-amp-short-20261223",
+   "title": "AMP 1-172075-6 BLU 단납 일정(1/5→12/25) Ying 회신 확인",
+   "date": "2026-12-23",
+   "start": "11:00",
+   "end": "11:20",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
