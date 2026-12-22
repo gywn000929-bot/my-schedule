@@ -1,5 +1,5 @@
 {
- "updated": "12/22 13:44",
+ "updated": "12/22 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -975,6 +975,17 @@
    "task": true
   },
   {
+   "id": "mail-feelux-stmt-20261222",
+   "title": "필룩스 12/22 출고분 거래명세서 확인",
+   "date": "2026-12-22",
+   "start": "16:00",
+   "end": "16:20",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-swcfuse-10k-20261223",
    "title": "성우 SW-102T 1만개 추가 출하(12/24) 회신 확인",
    "date": "2026-12-23",
@@ -992,6 +1003,17 @@
    "start": "10:00",
    "end": "10:40",
    "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-ying-addpo-20261223",
+   "title": "Ying 추가 P/O 400PCS 수신 확인 (over income)",
+   "date": "2026-12-23",
+   "start": "10:20",
+   "end": "10:40",
+   "cat": "yellow",
    "repeat": "",
    "bg": false,
    "task": true
