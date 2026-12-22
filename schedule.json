@@ -1,5 +1,5 @@
 {
- "updated": "12/22 12:43",
+ "updated": "12/22 13:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -958,7 +958,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-22": true
+   }
   },
   {
    "id": "mail-bizplan-20261222",
@@ -967,6 +970,17 @@
    "start": "15:00",
    "end": "17:00",
    "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-swcfuse-10k-20261223",
+   "title": "성우 SW-102T 1만개 추가 출하(12/24) 회신 확인",
+   "date": "2026-12-23",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
