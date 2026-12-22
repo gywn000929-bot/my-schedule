@@ -1,5 +1,5 @@
 {
- "updated": "12/22 18:44",
+ "updated": "12/23 07:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1020,6 +1020,17 @@
    "task": true
   },
   {
+   "id": "mail-newpo-1222-20261223",
+   "title": "신규 PO 11건 수신 확인 회신 (Ying·Ning·Ae F1/F2)",
+   "date": "2026-12-23",
+   "start": "09:20",
+   "end": "09:40",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-swcfuse-10k-20261223",
    "title": "성우 SW-102T 1만개 추가 출하(12/24) 회신 확인",
    "date": "2026-12-23",
@@ -1070,6 +1081,17 @@
    "start": "11:20",
    "end": "11:40",
    "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-newpo-order-20261223",
+   "title": "12/22 신규 PO 업체 발주 확인 (F1/F2/F5, 휴무 전)",
+   "date": "2026-12-23",
+   "start": "13:20",
+   "end": "14:00",
+   "cat": "yellow",
    "repeat": "",
    "bg": false,
    "task": true
