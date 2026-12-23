@@ -1,5 +1,5 @@
 {
- "updated": "12/23 07:44",
+ "updated": "12/23 09:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1017,7 +1017,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-23": true
+   }
   },
   {
    "id": "mail-newpo-1222-20261223",
@@ -1028,7 +1031,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-23": true
+   }
   },
   {
    "id": "mail-swcfuse-10k-20261223",
