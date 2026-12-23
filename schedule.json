@@ -1,5 +1,5 @@
 {
- "updated": "12/23 11:44",
+ "updated": "12/23 13:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1101,6 +1101,31 @@
    "start": "13:20",
    "end": "14:00",
    "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-close-20261223",
+   "title": "연호 12월 마감내역 확인·회신",
+   "date": "2026-12-23",
+   "start": "13:20",
+   "end": "13:40",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true,
+   "doneOn": {
+    "2026-12-23": true
+   }
+  },
+  {
+   "id": "mail-theconn-carry-20261223",
+   "title": "더콘 12/24 공급분 1월 마감(이월) 여부 회신",
+   "date": "2026-12-23",
+   "start": "14:00",
+   "end": "14:20",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
