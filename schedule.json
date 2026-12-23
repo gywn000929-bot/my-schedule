@@ -1,5 +1,5 @@
 {
- "updated": "12/23 13:44",
+ "updated": "12/23 14:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1128,7 +1128,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-23": true
+   }
   },
   {
    "id": "mail-yeonho-preship-20261224",
