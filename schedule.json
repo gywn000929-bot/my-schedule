@@ -1,5 +1,5 @@
 {
- "updated": "12/23 10:44",
+ "updated": "12/23 11:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1112,6 +1112,17 @@
    "start": "09:20",
    "end": "09:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-ship-20261224",
+   "title": "연호 12/24 입고자재 출하·인보이스 처리 (HOUSING 실물 전체 / TERMINAL 요청수량)",
+   "date": "2026-12-24",
+   "start": "10:00",
+   "end": "10:40",
+   "cat": "purple",
    "repeat": "",
    "bg": false,
    "task": true
