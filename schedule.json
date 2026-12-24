@@ -1,5 +1,5 @@
 {
- "updated": "12/24 13:44",
+ "updated": "12/24 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1226,6 +1226,28 @@
    "task": true
   },
   {
+   "id": "mail-ying-shortinfo-20261224",
+   "title": "Ying Daily Shortage 회신 첨부 확인 (12507HS-08L 등)",
+   "date": "2026-12-24",
+   "start": "16:00",
+   "end": "16:20",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-f2newpo-1224-20261224",
+   "title": "신규 PO F2DTP261224-001·-002(샘플, AIR) 수신 회신·업체 발주",
+   "date": "2026-12-24",
+   "start": "16:20",
+   "end": "17:00",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-etd-20261225",
    "title": "출고 ETD: F1·F2 해상",
    "date": "2026-12-25",
@@ -1255,7 +1277,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-28": true
+   }
   },
   {
    "id": "mail-etd-20270101",
