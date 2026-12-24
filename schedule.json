@@ -1,5 +1,5 @@
 {
- "updated": "12/24 12:43",
+ "updated": "12/24 13:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1145,7 +1145,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-23": true
+   }
   },
   {
    "id": "mail-yeonho-stmt-20261224",
@@ -1206,7 +1209,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-24": true
+   }
   },
   {
    "id": "mail-pcn10-tube-20261224",
