@@ -1,5 +1,5 @@
 {
- "updated": "12/24 08:43",
+ "updated": "12/24 09:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1186,6 +1186,20 @@
    "date": "2026-12-24",
    "start": "11:00",
    "end": "11:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true,
+   "doneOn": {
+    "2026-12-24": true
+   }
+  },
+  {
+   "id": "mail-wesung-close-20261224",
+   "title": "위성단자 12월 마감금액 확인·회신 (21,874,000원)",
+   "date": "2026-12-24",
+   "start": "11:40",
+   "end": "12:20",
    "cat": "pink",
    "repeat": "",
    "bg": false,
