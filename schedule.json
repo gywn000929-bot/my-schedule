@@ -1,5 +1,5 @@
 {
- "updated": "12/24 09:43",
+ "updated": "12/24 11:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1178,7 +1178,10 @@
    "cat": "purple",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-24": true
+   }
   },
   {
    "id": "mail-taeyang-close-20261224",
@@ -1222,6 +1225,17 @@
    "start": "09:00",
    "end": "09:20",
    "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yh396-addpo-20261228",
+   "title": "YH396-03JR BLK 추가 P/O 1,000PCS 수신 확인 (Ning)",
+   "date": "2026-12-28",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "yellow",
    "repeat": "",
    "bg": false,
    "task": true
