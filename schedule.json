@@ -1,5 +1,5 @@
 {
- "updated": "12/24 18:44",
+ "updated": "12/25 07:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1254,6 +1254,17 @@
    "start": "09:00",
    "end": "09:20",
    "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-ying-yeonho-inv-20261228",
+   "title": "Ying 문의 회신: 연호 하우징 1월분 = 1225DT 제외, 0101DT 청구 맞는지",
+   "date": "2026-12-28",
+   "start": "09:00",
+   "end": "09:20",
+   "cat": "pink",
    "repeat": "",
    "bg": false,
    "task": true
