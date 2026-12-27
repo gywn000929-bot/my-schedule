@@ -1,5 +1,5 @@
 {
- "updated": "12/25 07:44",
+ "updated": "12/28 07:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1290,6 +1290,50 @@
    "start": "10:00",
    "end": "10:40",
    "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-newpo-ack-20261228",
+   "title": "신규 PO 12건 수신 확인 회신 (12/26 F1·F2·F5)",
+   "date": "2026-12-28",
+   "start": "11:20",
+   "end": "11:40",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-newpo-order-20261228",
+   "title": "12/26 신규 PO 업체 발주 넣기 (F1·F2·F5, 연휴 전)",
+   "date": "2026-12-28",
+   "start": "13:20",
+   "end": "14:00",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-sparepart-detech-20261228",
+   "title": "전공장 스페어파트 발주 요청 확인 (DETECH, 선박편)",
+   "date": "2026-12-28",
+   "start": "14:40",
+   "end": "15:20",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-f5short-air-1225-20261228",
+   "title": "F5 Short 자재 AIR 요청 확인·회신 (Num)",
+   "date": "2026-12-28",
+   "start": "15:20",
+   "end": "15:40",
+   "cat": "mint",
    "repeat": "",
    "bg": false,
    "task": true
