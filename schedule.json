@@ -1,5 +1,5 @@
 {
- "updated": "12/28 17:44",
+ "updated": "12/28 18:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1471,7 +1471,7 @@
   },
   {
    "id": "mail-sample-f2dtp261228-002-20261229",
-   "title": "샘플 PO F2DTP261228-002 수신 회신·업체 발주 (AIR)",
+   "title": "샘플 PO F2DTP261228-002 AMP 2369508-1 수량 정리·김해반도 재고 확인",
    "date": "2026-12-29",
    "start": "10:40",
    "end": "11:20",
@@ -1497,6 +1497,39 @@
    "date": "2026-12-29",
    "start": "11:40",
    "end": "12:00",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-lg-sample-term-20261229",
+   "title": "LG 샘플 터미널 1종 입고 잡기·수주수량 정정 요청",
+   "date": "2026-12-29",
+   "start": "13:20",
+   "end": "14:00",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-jig-f1-02z-20261229",
+   "title": "JIG 신규 PO F1DTP261228-02Z 수신 회신·업체 발주",
+   "date": "2026-12-29",
+   "start": "14:00",
+   "end": "14:40",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-f2dtp261224-002rev-20261229",
+   "title": "F2DTP261224-002(REV) 수정 PO 확인 (5,500 반영 여부)",
+   "date": "2026-12-29",
+   "start": "14:40",
+   "end": "15:00",
    "cat": "pink",
    "repeat": "",
    "bg": false,
