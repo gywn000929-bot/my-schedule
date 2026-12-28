@@ -1,5 +1,5 @@
 {
- "updated": "12/28 12:44",
+ "updated": "12/28 13:43",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1377,6 +1377,17 @@
    "date": "2026-12-28",
    "start": "16:00",
    "end": "16:40",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-jigpo-1228-20261228",
+   "title": "JIG 신규 PO 업체 발주 (F1/F2DTP261228-01Z)",
+   "date": "2026-12-28",
+   "start": "16:40",
+   "end": "17:20",
    "cat": "purple",
    "repeat": "",
    "bg": false,
