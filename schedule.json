@@ -1,5 +1,5 @@
 {
- "updated": "12/28 15:44",
+ "updated": "12/28 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1407,6 +1407,17 @@
    "doneOn": {
     "2026-12-28": true
    }
+  },
+  {
+   "id": "mail-taeyang-pcn10-20261228",
+   "title": "태양 TUBE PCN10 자재 문제 확인·회신",
+   "date": "2026-12-28",
+   "start": "17:40",
+   "end": "18:00",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "mail-vit300-quote-20261229",
