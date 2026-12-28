@@ -1,5 +1,5 @@
 {
- "updated": "12/28 10:44",
+ "updated": "12/28 11:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1311,6 +1311,17 @@
    }
   },
   {
+   "id": "mail-htube-qty-20261228",
+   "title": "[긴급] 태양 H/TUBE 수량 확인·Ying 회신 (F2DAE261224-ADT(D))",
+   "date": "2026-12-28",
+   "start": "13:20",
+   "end": "13:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-newpo-order-20261228",
    "title": "12/26 신규 PO 업체 발주 넣기 (F1·F2·F5, 연휴 전)",
    "date": "2026-12-28",
@@ -1358,6 +1369,17 @@
    "task": true
   },
   {
+   "id": "mail-taxaudit-docs-20261228",
+   "title": "세무조사 자료제출요구서 내용 확인 (부장님 전달 3건)",
+   "date": "2026-12-28",
+   "start": "16:00",
+   "end": "16:40",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-vit300-quote-20261229",
    "title": "Ning 회신 확인: VIT-300 #5 BLK 견적 수신 여부 (F2DTP261226-008)",
    "date": "2026-12-29",
@@ -1374,6 +1396,28 @@
    "date": "2026-12-29",
    "start": "09:20",
    "end": "09:40",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-airshort-20261229",
+   "title": "Nit 회신 확인: F2 연호 에어 shortage 재계산",
+   "date": "2026-12-29",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-airinv-0101-20261229",
+   "title": "에어 인보이스 ETD 01-Jan-27 (F1+F2) 송부 (29일까지)",
+   "date": "2026-12-29",
+   "start": "10:00",
+   "end": "10:40",
    "cat": "blue",
    "repeat": "",
    "bg": false,
