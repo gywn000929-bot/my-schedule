@@ -1,5 +1,5 @@
 {
- "updated": "12/28 09:44",
+ "updated": "12/28 10:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -39,7 +39,8 @@
    "task": true,
    "doneOn": {
     "2026-12-14": true,
-    "2026-12-21": true
+    "2026-12-21": true,
+    "2026-12-28": true
    }
   },
   {
@@ -1304,7 +1305,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-28": true
+   }
   },
   {
    "id": "mail-newpo-order-20261228",
@@ -1315,7 +1319,10 @@
    "cat": "yellow",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-28": true
+   }
   },
   {
    "id": "mail-sparepart-detech-20261228",
@@ -1335,6 +1342,39 @@
    "start": "15:20",
    "end": "15:40",
    "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-jiyoung-taxinv-20261228",
+   "title": "지영정밀공업사 전자세금계산서 확인 (부장님 전달)",
+   "date": "2026-12-28",
+   "start": "15:40",
+   "end": "16:00",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-vit300-quote-20261229",
+   "title": "Ning 회신 확인: VIT-300 #5 BLK 견적 수신 여부 (F2DTP261226-008)",
+   "date": "2026-12-29",
+   "start": "09:00",
+   "end": "09:20",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-dec-close-20261229",
+   "title": "12월 마감내역 회신 확인 (반도김해·태양기전)",
+   "date": "2026-12-29",
+   "start": "09:20",
+   "end": "09:40",
+   "cat": "blue",
    "repeat": "",
    "bg": false,
    "task": true
