@@ -1,5 +1,5 @@
 {
- "updated": "12/29 15:44",
+ "updated": "12/29 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1660,6 +1660,50 @@
    "date": "2026-12-30",
    "start": "09:20",
    "end": "09:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-feelux-stmt-20261230",
+   "title": "KH필룩스 12/29 출고분 거래명세서 확인",
+   "date": "2026-12-30",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-taeyang-numbering-20261230",
+   "title": "태양기전 넘버링 명세서 수정본 확인 (단가 불일치)",
+   "date": "2026-12-30",
+   "start": "10:00",
+   "end": "10:20",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-sparepart-vessel-1229-20261230",
+   "title": "스페어파트 발주 (Vessel 29/12/2026 REVISED)",
+   "date": "2026-12-30",
+   "start": "10:20",
+   "end": "11:00",
+   "cat": "yellow",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-cst-price-20261230",
+   "title": "씨에스티 단가 인상 발주 승인 회신 확인",
+   "date": "2026-12-30",
+   "start": "11:00",
+   "end": "11:20",
    "cat": "pink",
    "repeat": "",
    "bg": false,
