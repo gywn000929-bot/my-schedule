@@ -1,5 +1,5 @@
 {
- "updated": "12/29 13:44",
+ "updated": "12/29 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1423,7 +1423,10 @@
    "cat": "pink",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-28": true
+   }
   },
   {
    "id": "mail-vit300-quote-20261229",
@@ -1608,6 +1611,28 @@
    }
   },
   {
+   "id": "mail-feelux-fcore-air-20261229",
+   "title": "FEELUX F/Core 샘플 에어 송부 (TR48-30-15 G15A YELLOW 20EA)",
+   "date": "2026-12-29",
+   "start": "17:00",
+   "end": "17:20",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-pcn10-air-20261229",
+   "title": "PCN10 WHT 3M 에어 출하 반영 (Ying 요청)",
+   "date": "2026-12-29",
+   "start": "17:20",
+   "end": "17:40",
+   "cat": "mint",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-kotiti-sample-20261229",
    "title": "KOTITI 시험분석 샘플 전달 확인",
    "date": "2026-12-29",
@@ -1624,6 +1649,17 @@
    "date": "2026-12-30",
    "start": "09:00",
    "end": "09:20",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-sparepart-plc-20261230",
+   "title": "스페어파트 PLC 3번→8번 대체 여부 회신 확인 (선준이)",
+   "date": "2026-12-30",
+   "start": "09:20",
+   "end": "09:40",
    "cat": "pink",
    "repeat": "",
    "bg": false,
