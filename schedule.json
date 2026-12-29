@@ -1,5 +1,5 @@
 {
- "updated": "12/29 12:44",
+ "updated": "12/29 13:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1602,7 +1602,10 @@
    "cat": "mint",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-29": true
+   }
   },
   {
    "id": "mail-kotiti-sample-20261229",
