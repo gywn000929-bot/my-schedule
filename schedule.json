@@ -1,5 +1,5 @@
 {
- "updated": "12/29 16:44",
+ "updated": "12/29 17:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -350,7 +350,8 @@
    "task": true,
    "doneOn": {
     "2026-12-16": true,
-    "2026-12-23": true
+    "2026-12-23": true,
+    "2026-12-30": true
    }
   },
   {
@@ -1704,6 +1705,17 @@
    "date": "2026-12-30",
    "start": "11:00",
    "end": "11:20",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-daeil-short-20261230",
+   "title": "대일CST 12/29 출고 명세서 대조·미납 수량 일정 회신 확인",
+   "date": "2026-12-30",
+   "start": "11:20",
+   "end": "11:40",
    "cat": "pink",
    "repeat": "",
    "bg": false,
