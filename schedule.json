@@ -1,5 +1,5 @@
 {
- "updated": "12/30 15:44",
+ "updated": "12/30 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1744,7 +1744,10 @@
    "cat": "purple",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-30": true
+   }
   },
   {
    "id": "mail-bunyoung-vit300-20261231",
