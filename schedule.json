@@ -1,5 +1,5 @@
 {
- "updated": "12/30 10:44",
+ "updated": "12/30 12:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1719,6 +1719,17 @@
    "date": "2026-12-30",
    "start": "11:20",
    "end": "11:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-bunyoung-vit300-20261231",
+   "title": "번영 VIT-300 #4 BLK 500M 택배 입고 확인·출하 반영",
+   "date": "2026-12-31",
+   "start": "09:00",
+   "end": "09:20",
    "cat": "pink",
    "repeat": "",
    "bg": false,
