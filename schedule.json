@@ -1,5 +1,5 @@
 {
- "updated": "12/30 16:44",
+ "updated": "12/30 17:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1562,7 +1562,10 @@
    "cat": "purple",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-29": true
+   }
   },
   {
    "id": "mail-daeil-stmt-20261229",
@@ -1801,6 +1804,39 @@
    "cat": "mint",
    "repeat": "",
    "bg": false
+  },
+  {
+   "id": "mail-edu-ainote-20270204",
+   "title": "교육: 디지털 노트 기반 AI 업무활용 실무 (경남TP)",
+   "date": "2027-02-04",
+   "start": "09:00",
+   "end": "17:00",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": false
+  },
+  {
+   "id": "mail-edu-aiagent-20270831",
+   "title": "교육: 오픈소스 AI 에이전트 업무 자동화 (경남TP, 1일차)",
+   "date": "2027-08-31",
+   "start": "09:00",
+   "end": "17:00",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": false
+  },
+  {
+   "id": "mail-edu-aiagent-20270901",
+   "title": "교육: 오픈소스 AI 에이전트 업무 자동화 (경남TP, 2일차)",
+   "date": "2027-09-01",
+   "start": "09:00",
+   "end": "17:00",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": false
   }
  ]
 }
