@@ -1,5 +1,5 @@
 {
- "updated": "12/30 12:44",
+ "updated": "12/30 13:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1720,6 +1720,17 @@
    "start": "11:20",
    "end": "11:40",
    "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-price-cut-20261230",
+   "title": "2026 단가 인하내역 정리 (감사자료·사업계획서)",
+   "date": "2026-12-30",
+   "start": "13:20",
+   "end": "14:00",
+   "cat": "purple",
    "repeat": "",
    "bg": false,
    "task": true
