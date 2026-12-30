@@ -1,5 +1,5 @@
 {
- "updated": "12/29 17:44",
+ "updated": "12/30 10:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1686,7 +1686,10 @@
    "cat": "blue",
    "repeat": "",
    "bg": false,
-   "task": true
+   "task": true,
+   "doneOn": {
+    "2026-12-30": true
+   }
   },
   {
    "id": "mail-sparepart-vessel-1229-20261230",
