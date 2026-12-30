@@ -1,5 +1,5 @@
 {
- "updated": "12/30 13:44",
+ "updated": "12/30 15:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1736,12 +1736,45 @@
    "task": true
   },
   {
+   "id": "mail-stock-amount-20261230",
+   "title": "2026 마감 재고 자재 리스트·금액 정리 보고 (담당 업체)",
+   "date": "2026-12-30",
+   "start": "16:00",
+   "end": "16:40",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
    "id": "mail-bunyoung-vit300-20261231",
    "title": "번영 VIT-300 #4 BLK 500M 택배 입고 확인·출하 반영",
    "date": "2026-12-31",
    "start": "09:00",
    "end": "09:20",
    "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-yeonho-short-0104-20261231",
+   "title": "연호 미입고 자재 1/4 입고 회신 확인 (25045TS 등)",
+   "date": "2026-12-31",
+   "start": "09:20",
+   "end": "09:40",
+   "cat": "pink",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-bizplan-air-review-20261231",
+   "title": "계장님 사업계획서 15p 에어데이터 검토 회신 확인",
+   "date": "2026-12-31",
+   "start": "09:40",
+   "end": "10:00",
+   "cat": "purple",
    "repeat": "",
    "bg": false,
    "task": true
