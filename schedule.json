@@ -1,5 +1,5 @@
 {
- "updated": "12/31 14:43",
+ "updated": "12/31 16:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1824,6 +1824,17 @@
    "doneOn": {
     "2026-12-31": true
    }
+  },
+  {
+   "id": "mail-sungwoo-taxinv-20261231",
+   "title": "성우실업 12월 전자세금계산서 확인·수신 처리",
+   "date": "2026-12-31",
+   "start": "17:00",
+   "end": "17:20",
+   "cat": "blue",
+   "repeat": "",
+   "bg": false,
+   "task": true
   },
   {
    "id": "mail-etd-20270101",
