@@ -1,5 +1,5 @@
 {
- "updated": "12/30 17:44",
+ "updated": "12/31 09:44",
  "events": [
   {
    "id": "task-vessel-list",
@@ -1780,6 +1780,17 @@
    "date": "2026-12-31",
    "start": "09:40",
    "end": "10:00",
+   "cat": "purple",
+   "repeat": "",
+   "bg": false,
+   "task": true
+  },
+  {
+   "id": "mail-ai-edu-overlap-20261231",
+   "title": "계장님 AI 교육 일정, 내 일정과 겹치는지 확인·회신",
+   "date": "2026-12-31",
+   "start": "10:00",
+   "end": "10:20",
    "cat": "purple",
    "repeat": "",
    "bg": false,
